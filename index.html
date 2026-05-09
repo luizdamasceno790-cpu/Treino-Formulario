@@ -12,31 +12,42 @@
 
     <section>
         <form action="" method="get">
-            <fieldset>
+            <!-- <fieldset>
+                <legend>Dados Pessoais</legend>
+                Dados Pessoais -->
+            <!-- <label for="userName">Nome</label>
+            <input type="text" name="userName" required>
+            <br>
+            <label for="userAge">Idade</label>
+            <input type="number" name="userAge" min="12" max="100" required>
+            <br>
+            <label for="birthDate">Data de nascimento</label>
+            <input type="date" name="birthDate">
+            <br>
+            <label for="userEmail">Email</label>
+            <input type="email" name="userEmail" required>
+            <br>
+            <label for="userPhoneNumber">Telefone</label>
+            <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="99999999999">
+            <br>
+            <label for="userImage">Upload de foto</label>
+            <input type="file" accept="image/*" name="userImage"> -->
+<!-- 
+            </fieldset> --> 
+<br>
 
-                <!-- Dados Pessoais -->
-                <legend>Dados Pessoais</legend>  
-                           
-                <label for="userName">Nome</label>
-                <input type="text" name="userName" required>
-                <br>
-                <label for="userAge">Idade</label>
-                <input type="number" name="userAge" min="12" max="100" required>
-                <br>
-                <label for="birthDate">Data de nascimento</label>
-                <input type="date" name="birthDate">
-                <br>
-                <label for="userEmail">Email</label>
-                <input type="email" name="userEmail" required>
-                <br>
-                <label for="userPhoneNumber">Telefone</label>
-                <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="99999999999">
-                <br>
-                <label for="userImage">Upload de foto</label>
-                <input type="file" accept="image/*" name="userImage">
+            <fieldset>
+                <legend>Perfil</legend>
+                <p>Gênero:</p>
+                <input type="radio" name="userGender" value="Masculino">
+                <label for="userGender">Masculino</label>
+
+                <input type="radio" name="userGender" value="Feminino">
+                <label for="userGender">Feminino</label>
+                <input type="radio" name="userGender" value="notInformed">
+                <label for="userGender">Prefiro não informar</label>
 
             </fieldset>
-
             <br>
             <button type="submit">Enviar</button>
 
